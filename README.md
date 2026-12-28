@@ -1,27 +1,26 @@
-# Currency Exchange Calculator Application
+# Currency Converter
 
-This project is a currency exchange calculator built with **React**. The app allows users to calculate the exchange rate from one selected currency to another, using data fetched from a public API.
+Exchange rate calculator using live data.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 
 ## Features
 
-- Built with **React**.
-- Fetches currency exchange rates from an API using **Axios**.
-- Utilizes **useState** for state management.
-- Implements **asynchronous programming** for API requests.
-- Allows easy conversion from one selected currency to another.
+- Convert between currencies
+- Rates from freecurrencyapi.com
 
-## How It Works
+## Getting started
 
-1. The user selects the source and target currencies.
-2. Exchange rates are fetched from the specified API.
-3. Based on the user's input, the app calculates the exchange rate between the selected currencies and displays the result.
+```bash
+git clone https://github.com/metehannolgun/currency-app-React.git
+cd currency-app-React
+cd currency-app
+npm install
+npm run dev
+```
 
-## Technologies Used
+Use your own freecurrencyapi.com API key.
 
-- **React**: For building the user interface.
-- **Axios**: For making API requests.
-- **JavaScript (ES6)**: As the programming language.
-- **CSS**: For basic styling.
+---
 
-
-
+Built by [Metehan Olgun](https://github.com/metehannolgun)
